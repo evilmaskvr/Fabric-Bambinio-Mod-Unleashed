@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "bambiniomodunleashed",
+	"version": "${version}",
+	"name": "Bambinio Mod Unleashed",
+	"description": "Foolish creature, Feeel the enchanted power, of, BAMBINIO",
+	"authors": [
+		"Bambinio Master"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT-Liecense",
+	"icon": "assets/bambiniomodunleashed/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.bambinio.bambiniomodunleashed.BambinioModUnleashed"
+		],
+		"fabric-datagen": [
+			"net.bambinio.bambiniomodunleashed.BambinioModUnleashedDataGenerator"
+		]
+	},
+	"mixins": [
+		"bambiniomodunleashed.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
