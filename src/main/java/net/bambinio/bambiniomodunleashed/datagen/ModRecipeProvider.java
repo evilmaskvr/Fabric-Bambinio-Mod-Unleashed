@@ -40,6 +40,30 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .group("ruby")
                         .save(output);
 
+                shaped(RecipeCategory.MISC, ModItems.CHISEL)
+                        .pattern(" D ")
+                        .pattern("DBD")
+                        .pattern(" M ")
+                        .define('M', ModItems.METAL_ROD)
+                        .define('B', Items.BRUSH)
+                        .define('D', Items.IRON_INGOT)
+                        .unlockedBy(getHasName(Items.BRUSH), has(Items.BRUSH))
+                        .unlockedBy(getHasName(Items.STICK), has(Items.STICK))
+                        .unlockedBy(getHasName(Items.IRON_INGOT), has(Items.IRON_INGOT))
+                        .group("brush")
+                        .save(output);
+
+                shaped(RecipeCategory.MISC, ModItems.METAL_ROD)
+                        .pattern(" i ")
+                        .pattern("iSi")
+                        .pattern(" i ")
+                        .define('S', Items.STICK)
+                        .define('i', Items.IRON_NUGGET)
+                        .unlockedBy(getHasName(Items.STICK), has(Items.STICK))
+                        .unlockedBy(getHasName(Items.IRON_INGOT), has(Items.IRON_INGOT))
+                        .group("stick")
+                        .save(output);
+
                 shapeless(RecipeCategory.MISC, ModItems.RAW_RUBY, 9)
                         .requires(ModBlocks.RAW_RUBY_BLOCK)
                         .unlockedBy(getHasName(ModBlocks.RAW_RUBY_BLOCK), has(ModBlocks.RAW_RUBY_BLOCK))

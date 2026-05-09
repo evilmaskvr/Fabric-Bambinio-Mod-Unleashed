@@ -19,6 +19,7 @@ public class ModCreativeModeTabs {
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.RUBY);
                         output.accept(ModItems.RAW_RUBY);
+                        output.accept(ModItems.CHISEL);
 
                     }).build());
 
@@ -31,6 +32,16 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.RAW_RUBY_BLOCK);
                         output.accept(ModBlocks.RUBY_DEEPSLATE_ORE);
                         output.accept(ModBlocks.RUBY_ORE);
+
+
+                    }).build());
+
+    public static final CreativeModeTab CUSTOM_ITEMS = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
+            Identifier.fromNamespaceAndPath(BambinioModUnleashed.MOD_ID, "custom_items"),
+            FabricCreativeModeTab.builder().icon(() -> new ItemStack(ModItems.CHISEL))
+                    .title(Component.translatable("creativemodetab.bambiniomodunleashed.custom_items"))
+                    .displayItems((parameters, output) -> {
+                        output.accept(ModItems.CHISEL);
 
 
                     }).build());
